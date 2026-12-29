@@ -18,7 +18,7 @@
 
 ## Bahasa Indonesia
 
-Userscript **Tripo 3D Downloader** (`v1.9`) menambahkan panel mengambang bergaya *dark glassmorphism* di pojok kanan bawah [Tripo Studio](https://studio.tripo3d.ai/) untuk mencari, memfilter, dan mengunduh file model 3D yang benar-benar sudah dimuat oleh browser.
+Userscript **Tripo 3D Downloader** (`v1.0`) menambahkan panel mengambang bergaya *dark glassmorphism* di pojok kanan bawah [Tripo Studio](https://studio.tripo3d.ai/) untuk mencari, memfilter, dan mengunduh file model 3D yang benar-benar sudah dimuat oleh browser.
 
 ### Fitur
 
@@ -59,7 +59,7 @@ Userscript **Tripo 3D Downloader** (`v1.9`) menambahkan panel mengambang bergaya
 | Properti | Nilai |
 | --- | --- |
 | Nama | Tripo 3D Downloader |
-| Versi | `1.9` |
+| Versi | `1.0` |
 | Author | `pahmi-root` |
 | Target Situs | `https://studio.tripo3d.ai/*` |
 | File | `script.js` |
@@ -68,7 +68,7 @@ Userscript **Tripo 3D Downloader** (`v1.9`) menambahkan panel mengambang bergaya
 
 ## English
 
-**Tripo 3D Downloader** (`v1.9`) is a Tampermonkey userscript that adds a compact dark glassmorphism floating panel to the bottom-right corner of [Tripo Studio](https://studio.tripo3d.ai/), allowing you to detect, filter, and download 3D model files actually loaded by your browser.
+**Tripo 3D Downloader** (`v1.0`) is a Tampermonkey userscript that adds a compact dark glassmorphism floating panel to the bottom-right corner of [Tripo Studio](https://studio.tripo3d.ai/), allowing you to detect, filter, and download 3D model files actually loaded by your browser.
 
 ### Features
 
@@ -109,7 +109,7 @@ Userscript **Tripo 3D Downloader** (`v1.9`) menambahkan panel mengambang bergaya
 | Property | Value |
 | --- | --- |
 | Name | Tripo 3D Downloader |
-| Version | `1.9` |
+| Version | `1.0` |
 | Author | `pahmi-root` |
 | Match | `https://studio.tripo3d.ai/*` |
 | File | `script.js` |

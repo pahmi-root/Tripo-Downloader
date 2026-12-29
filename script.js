@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tripo 3D Downloader
 // @namespace    http://tampermonkey.net/
-// @version      1.9
+// @version      1.0
 // @description  Cari model Tripo, unduh format yang benar-benar terdeteksi
 // @author       pahmi-root
 // @match        https://studio.tripo3d.ai/*
